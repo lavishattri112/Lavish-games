@@ -1,0 +1,135 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+  background: #071a12;
+  font-family: Arial, sans-serif;
+  color: white;
+  touch-action: none;
+}
+
+#game {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.topbar {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  background: linear-gradient(#000b, transparent);
+  pointer-events: none;
+}
+
+.brand {
+  font-weight: 900;
+  font-size: 13px;
+}
+
+.score {
+  font-size: 27px;
+  font-weight: bold;
+  color: #ffe45c;
+}
+
+.score small {
+  font-size: 10px;
+  color: white;
+}
+
+.overs {
+  font-size: 13px;
+}
+
+#message {
+  position: absolute;
+  z-index: 3;
+  top: 35%;
+  width: 100%;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 0 3px 10px #000;
+  pointer-events: none;
+}
+
+.bottom {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 12px 15px 20px;
+  z-index: 3;
+  background: linear-gradient(transparent, #000b);
+}
+
+.hint {
+  text-align: center;
+  font-size: 13px;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+button {
+  width: 145px;
+  height: 58px;
+  border: 2px solid #fff8;
+  border-radius: 15px;
+  color: white;
+  font-size: 19px;
+  font-weight: 900;
+  background: linear-gradient(135deg, #087a38, #00bd66);
+  box-shadow: 0 5px 15px #0008;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+#hit {
+  background: linear-gradient(135deg, #c44b00, #ff9c16);
+}
+
+button:active {
+  transform: scale(.94);
+}
+
+.footer {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #ddd;
+}
+
+@media(max-width: 500px) {
+  .brand { font-size: 10px; }
+  .score { font-size: 23px; }
+  .overs { font-size: 11px; }
+  button { width: 42%; }
+}
